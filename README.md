@@ -5,7 +5,7 @@ Este repositorio contiene el módulo de **Ventas y Historial** desarrollado como
 
 El sistema permite seleccionar productos, registrar la cantidad a vender, validar las existencias en tiempo real y consultar el historial de ventas con fechas y totales.
 
-## 🛠Tecnologías utilizadas
+## Tecnologías utilizadas
 - **Flutter:** Desarrollo de la interfaz móvil.
 - **Dart:** Lenguaje de programación.
 - **SQLite (sqflite):** Conexión y gestión de la base de datos local.
