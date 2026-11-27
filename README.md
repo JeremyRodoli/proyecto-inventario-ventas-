@@ -18,8 +18,19 @@ El sistema permite seleccionar productos, registrar la cantidad a vender, valida
 - Pantalla de historial de ventas con formato de fecha local (día/mes/año).
 - Conexión exitosa con la base de datos y la lógica del Integrante 2.
 
-## Estructura de mi módulo
 
+## Prueba de funcionamiento
+Para probar el módulo, se inyectaron productos de prueba en la base de datos.
+
+- Se selecciona "Arroz de prueba" y se venden 3 unidades. El sistema descuenta el stock correctamente.
+- Al intentar vender 20 unidades (más del stock disponible), el sistema muestra una alerta de "Stock insuficiente".
+- El historial refleja la venta con el total en pesos dominicanos (RD$) y la fecha exacta.
+
+## Autor
+Integrante 3 – Módulo de Ventas e Historial.
+Asignatura: Introducción al Desarrollo de Aplicaciones Móviles.
+
+## Estructura de mi módulo
 ```text
 lib/
 ├── screens/
@@ -27,3 +38,4 @@ lib/
 │   └── historial_screen.dart   # Pantalla de consulta de historial
 └── database/
     └── database_helper.dart    # Base de datos (Integrante 2)
+
